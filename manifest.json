@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Saaya-e-Tadbeer — Digital Guide by Arif",
+  "short_name": "Saaya-e-Tadbeer",
+  "description": "Bilingual (Urdu & English) Takaful & Insurance Guide, 100 Verified Q&As, Calculator & 1-to-1 Assistant.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071933",
+  "theme_color": "#0b2545",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
